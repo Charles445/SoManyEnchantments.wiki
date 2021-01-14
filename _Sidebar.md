@@ -2,10 +2,10 @@
 
 **Enchantments**
 
-Adept  
-Advanced Bane of Arthropods  
-Advanced Blast Protection  
-Advanced Efficiency  
+[Adept](https://github.com/Charles445/SoManyEnchantments/wiki/Adept)  
+[Advanced Bane of Arthropods](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Bane-of-Arthropods)  
+[Advanced Blast Protection](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Blast-Protection)  
+[Advanced Efficiency](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Efficiency)  
 Advanced Feather Falling  
 Advanced Fire Aspect  
 Advanced Fire Protection  
