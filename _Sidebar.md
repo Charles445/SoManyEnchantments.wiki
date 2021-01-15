@@ -22,7 +22,7 @@ Advanced Punch
 Advanced Sharpness  
 Advanced Smite  
 Advanced Thorns  
-Ancient Sealed Curses  
+[Ancient Sealed Curses](https://github.com/Charles445/SoManyEnchantments/wiki/Ancient-Sealed-Curses)  
 Ancient Sword Mastery  
 Arc Slash  
 Ash Destroyer  
