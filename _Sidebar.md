@@ -6,8 +6,8 @@
 [Advanced Bane of Arthropods](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Bane-of-Arthropods)  
 [Advanced Blast Protection](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Blast-Protection)  
 [Advanced Efficiency](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Efficiency)  
-Advanced Feather Falling  
-Advanced Fire Aspect  
+[Advanced Feather Falling](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Feather-Falling)  
+[Advanced Fire Aspect](https://github.com/Charles445/SoManyEnchantments/wiki/Advanced-Fire-Aspect)  
 Advanced Fire Protection  
 Advanced Flame  
 Advanced Knockback  
@@ -65,7 +65,7 @@ Inner Berserk
 Instability  
 Jagged Rake  
 Lesser Bane of Arthropods  
-Lesser Fire Aspect  
+[Lesser Fire Aspect](https://github.com/Charles445/SoManyEnchantments/wiki/Lesser-Fire-Aspect)  
 Lesser Flame  
 Lesser Sharpness  
 Lesser Smite  
@@ -111,7 +111,7 @@ Subject Mathematics
 Subject P.E.  
 Subject Science  
 Supreme Bane of Arthropods  
-Supreme Fire Aspect  
+[Supreme Fire Aspect](https://github.com/Charles445/SoManyEnchantments/wiki/Supreme-Fire-Aspect)  
 Supreme Flame  
 Supreme Sharpness  
 Supreme Smite  
