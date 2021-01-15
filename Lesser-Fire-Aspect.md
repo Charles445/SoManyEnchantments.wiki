@@ -2,4 +2,4 @@ Applies to: Swords
 
 Effect: Sets enemies on fire.
 
-Lasts for half times as long as vanilla Fire Aspect.
+Lasts for half as long as vanilla Fire Aspect.
